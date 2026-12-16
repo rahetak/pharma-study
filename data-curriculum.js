@@ -28,9 +28,9 @@ window.CURRICULUM = {
         {
           sem: 2,
           courses: [
-            { id: 'MD202', ar: 'بيولوجيا الخلية', en: 'Cell Biology' },
+            { id: 'MD202', ar: 'بيولوجيا الخلية', en: 'Cell Biology', topics: ['cb-eukaryote', 'cb-membrane', 'cb-passive', 'cb-signaling'] },
             { id: 'MD203', ar: 'التشريح', en: 'Anatomy', topics: ['anat-tissues', 'anat-blood', 'anat-endocrine'] },
-            { id: 'MD204', ar: 'علم الأنسجة', en: 'Histology' },
+            { id: 'MD204', ar: 'علم الأنسجة', en: 'Histology', topics: ['hi-epithelial', 'hi-connective', 'hi-muscle-nerve'] },
             { id: 'PC203', ar: 'الكيمياء التحليلية الصيدلية (٢)', en: 'Pharmaceutical Analytical Chemistry II' },
             { id: 'PC204', ar: 'الكيمياء العضوية الصيدلية (٢)', en: 'Pharmaceutical Organic Chemistry II' },
             { id: 'PG202', ar: 'العقاقير (١)', en: 'Pharmacognosy I' },
