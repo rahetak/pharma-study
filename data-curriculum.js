@@ -48,8 +48,8 @@ window.CURRICULUM = {
         {
           sem: 3,
           courses: [
-            { id: 'MD305', ar: 'الفسيولوجيا والفسيولوجيا المرضية', en: 'Physiology & Pathophysiology', topics: ['ph-homeostasis', 'ph-action-potential'] },
-            { id: 'PC305', ar: 'الكيمياء التحليلية الصيدلية (٣)', en: 'Pharmaceutical Analytical Chemistry III' },
+            { id: 'MD305', ar: 'الفسيولوجيا والفسيولوجيا المرضية', en: 'Physiology & Pathophysiology', topics: ['ph-homeostasis', 'ph-action-potential', 'ph-vessels', 'ph-bp'] },
+            { id: 'PC305', ar: 'الكيمياء التحليلية الصيدلية (٣)', en: 'Pharmaceutical Analytical Chemistry III', topics: ['ac3-separations', 'ac3-absorption'] },
             { id: 'PC306', ar: 'الكيمياء العضوية الصيدلية (٣)', en: 'Pharmaceutical Organic Chemistry III' },
             { id: 'PG303', ar: 'العقاقير (٢)', en: 'Pharmacognosy II' },
             { id: 'PT303', ar: 'الصيدلانيات (١)', en: 'Pharmaceutics I', topics: ['routes'] },
@@ -59,10 +59,10 @@ window.CURRICULUM = {
         {
           sem: 4,
           courses: [
-            { id: 'MD406', ar: 'الباثولوجي', en: 'Pathology' },
+            { id: 'MD406', ar: 'الباثولوجي', en: 'Pathology', topics: ['pt-inflammation', 'pt-acute-chronic'] },
             { id: 'NP403', ar: 'مهارات التواصل', en: 'Communication Skills' },
-            { id: 'PB401', ar: 'الكيمياء الحيوية (١)', en: 'Biochemistry I' },
-            { id: 'PC407', ar: 'التحليل الآلي', en: 'Instrumental Analysis' },
+            { id: 'PB401', ar: 'الكيمياء الحيوية (١)', en: 'Biochemistry I', topics: ['bc-enzymes', 'bc-glycolysis'] },
+            { id: 'PC407', ar: 'التحليل الآلي', en: 'Instrumental Analysis', topics: ['ia-photometer'] },
             { id: 'PC408', ar: 'الكيمياء العضوية الصيدلية (٤)', en: 'Pharmaceutical Organic Chemistry IV' },
             { id: 'PM401', ar: 'الأحياء الدقيقة العامة والمناعة', en: 'General Microbiology & Immunology', topics: ['prokaryote', 'growth'] },
             { id: 'PT404', ar: 'الصيدلانيات (٢)', en: 'Pharmaceutics II' }
