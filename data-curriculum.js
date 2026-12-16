@@ -32,7 +32,7 @@ window.CURRICULUM = {
             { id: 'MD203', ar: 'التشريح', en: 'Anatomy', topics: ['anat-tissues', 'anat-blood', 'anat-endocrine'] },
             { id: 'MD204', ar: 'علم الأنسجة', en: 'Histology', topics: ['hi-epithelial', 'hi-connective', 'hi-muscle-nerve'] },
             { id: 'PC203', ar: 'الكيمياء التحليلية الصيدلية (٢)', en: 'Pharmaceutical Analytical Chemistry II' },
-            { id: 'PC204', ar: 'الكيمياء العضوية الصيدلية (٢)', en: 'Pharmaceutical Organic Chemistry II' },
+            { id: 'PC204', ar: 'الكيمياء العضوية الصيدلية (٢)', en: 'Pharmaceutical Organic Chemistry II', topics: ['oc2-alkanes'] },
             { id: 'PG202', ar: 'العقاقير (١)', en: 'Pharmacognosy I' },
             { id: 'PT202', ar: 'الصيدلة الفيزيائية', en: 'Physical Pharmacy' },
             { id: 'UR203', ar: 'التفكير النقدي', en: 'Critical Thinking' }
@@ -48,7 +48,7 @@ window.CURRICULUM = {
         {
           sem: 3,
           courses: [
-            { id: 'MD305', ar: 'الفسيولوجيا والفسيولوجيا المرضية', en: 'Physiology & Pathophysiology' },
+            { id: 'MD305', ar: 'الفسيولوجيا والفسيولوجيا المرضية', en: 'Physiology & Pathophysiology', topics: ['ph-homeostasis', 'ph-action-potential'] },
             { id: 'PC305', ar: 'الكيمياء التحليلية الصيدلية (٣)', en: 'Pharmaceutical Analytical Chemistry III' },
             { id: 'PC306', ar: 'الكيمياء العضوية الصيدلية (٣)', en: 'Pharmaceutical Organic Chemistry III' },
             { id: 'PG303', ar: 'العقاقير (٢)', en: 'Pharmacognosy II' },
