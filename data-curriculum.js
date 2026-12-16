@@ -50,8 +50,8 @@ window.CURRICULUM = {
           courses: [
             { id: 'MD305', ar: 'الفسيولوجيا والفسيولوجيا المرضية', en: 'Physiology & Pathophysiology', topics: ['ph-homeostasis', 'ph-action-potential', 'ph-vessels', 'ph-bp'] },
             { id: 'PC305', ar: 'الكيمياء التحليلية الصيدلية (٣)', en: 'Pharmaceutical Analytical Chemistry III', topics: ['ac3-separations', 'ac3-absorption'] },
-            { id: 'PC306', ar: 'الكيمياء العضوية الصيدلية (٣)', en: 'Pharmaceutical Organic Chemistry III', topics: ['oc3-alkene-addition'] },
-            { id: 'PG303', ar: 'العقاقير (٢)', en: 'Pharmacognosy II' },
+            { id: 'PC306', ar: 'الكيمياء العضوية الصيدلية (٣)', en: 'Pharmaceutical Organic Chemistry III', topics: ['oc3-alkene-addition', 'oc3-elimination'] },
+            { id: 'PG303', ar: 'العقاقير (٢)', en: 'Pharmacognosy II', topics: ['pg2-secondary-metabolites', 'pg2-antioxidants'] },
             { id: 'PT303', ar: 'الصيدلانيات (١)', en: 'Pharmaceutics I', topics: ['routes'] },
             { id: 'UR304', ar: 'ريادة الأعمال', en: 'Entrepreneurship' }
           ]
@@ -62,7 +62,7 @@ window.CURRICULUM = {
             { id: 'MD406', ar: 'الباثولوجي', en: 'Pathology', topics: ['pt-inflammation', 'pt-acute-chronic', 'pt-injury-repair'] },
             { id: 'NP403', ar: 'مهارات التواصل', en: 'Communication Skills' },
             { id: 'PB401', ar: 'الكيمياء الحيوية (١)', en: 'Biochemistry I', topics: ['bc-enzymes', 'bc-glycolysis'] },
-            { id: 'PC407', ar: 'التحليل الآلي', en: 'Instrumental Analysis', topics: ['ia-photometer'] },
+            { id: 'PC407', ar: 'التحليل الآلي', en: 'Instrumental Analysis', topics: ['ia-photometer', 'ia-hplc'] },
             { id: 'PC408', ar: 'الكيمياء العضوية الصيدلية (٤)', en: 'Pharmaceutical Organic Chemistry IV', topics: ['oc4-carbonyl', 'oc4-amines'] },
             { id: 'PM401', ar: 'الأحياء الدقيقة العامة والمناعة', en: 'General Microbiology & Immunology', topics: ['prokaryote', 'growth', 'mb-antibacterial', 'mb-resistance'] },
             { id: 'PT404', ar: 'الصيدلانيات (٢)', en: 'Pharmaceutics II', topics: ['pt2-formulation'] }

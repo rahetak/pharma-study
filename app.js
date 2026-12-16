@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var SUBJECTS = [window.DATA_ANAT, window.DATA_ORGCHEM, window.DATA_CELLBIO, window.DATA_HISTO, window.DATA_PHYSIO, window.DATA_ORGCHEM2, window.DATA_ANALYT1, window.DATA_PHYPHARM, window.DATA_ANALYT2, window.DATA_PHARMACOG, window.DATA_MEDPLANTS, window.DATA_MEDTERM, window.DATA_PHARMORIENT, window.DATA_PHYSIO2, window.DATA_BIOCHEM, window.DATA_ANALYT3, window.DATA_PATHOLOGY, window.DATA_INSTRUMENT, window.DATA_ORGCHEM3, window.DATA_ORGCHEM4, window.DATA_PHARMACEUTICS2, window.DATA_MICRO2, window.DATA_PATHOLOGY2, window.DATA_PHARM, window.DATA_PHARMCEUTICS, window.DATA_MICRO].filter(Boolean);
+  var SUBJECTS = [window.DATA_ANAT, window.DATA_ORGCHEM, window.DATA_CELLBIO, window.DATA_HISTO, window.DATA_PHYSIO, window.DATA_ORGCHEM2, window.DATA_ANALYT1, window.DATA_PHYPHARM, window.DATA_ANALYT2, window.DATA_PHARMACOG, window.DATA_MEDPLANTS, window.DATA_MEDTERM, window.DATA_PHARMORIENT, window.DATA_PHYSIO2, window.DATA_BIOCHEM, window.DATA_ANALYT3, window.DATA_PATHOLOGY, window.DATA_INSTRUMENT, window.DATA_ORGCHEM3, window.DATA_ORGCHEM4, window.DATA_PHARMACEUTICS2, window.DATA_MICRO2, window.DATA_PATHOLOGY2, window.DATA_PHARMACOG2, window.DATA_ORGCHEM3B, window.DATA_INSTRUMENT2, window.DATA_PHARM, window.DATA_PHARMCEUTICS, window.DATA_MICRO].filter(Boolean);
   var CUR = window.CURRICULUM;
   var REPO = 'https://github.com/rahetak/pharma-study';
   var TOPICS = [];
