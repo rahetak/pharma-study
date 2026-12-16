@@ -1,4 +1,4 @@
-const CACHE = 'pharma-study-v7';
+const CACHE = 'pharma-study-v8';
 const ASSETS = [
   './',
   './index.html',
@@ -10,6 +10,7 @@ const ASSETS = [
   './data-year2.js',
   './data-year1c.js',
   './data-year1d.js',
+  './data-year1e.js',
   './data-pharm.js',
   './data-pharmcx.js',
   './data-micro.js',
