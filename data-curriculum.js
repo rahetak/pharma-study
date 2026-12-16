@@ -17,9 +17,9 @@ window.CURRICULUM = {
           courses: [
             { id: 'MD101', ar: 'المصطلحات الطبية', en: 'Medical Terminology' },
             { id: 'NP101', ar: 'تكنولوجيا المعلومات', en: 'Information Technology' },
-            { id: 'PC101', ar: 'الكيمياء التحليلية الصيدلية (١)', en: 'Pharmaceutical Analytical Chemistry I' },
+            { id: 'PC101', ar: 'الكيمياء التحليلية الصيدلية (١)', en: 'Pharmaceutical Analytical Chemistry I', topics: ['ac1-quant', 'ac1-curves', 'ac1-gravimetric'] },
             { id: 'PC102', ar: 'الكيمياء العضوية الصيدلية (١)', en: 'Pharmaceutical Organic Chemistry I', topics: ['oc-groups', 'oc-acidbase'] },
-            { id: 'PG101', ar: 'النباتات الطبية', en: 'Medicinal Plants' },
+            { id: 'PG101', ar: 'النباتات الطبية', en: 'Medicinal Plants', topics: ['mp-authentication', 'mp-evidence'] },
             { id: 'PT101', ar: 'مدخل إلى الصيدلة', en: 'Pharmacy Orientation' },
             { id: 'UR101', ar: 'الرياضيات', en: 'Mathematics' },
             { id: 'UR102', ar: 'علم النفس', en: 'Psychology' }
@@ -31,10 +31,10 @@ window.CURRICULUM = {
             { id: 'MD202', ar: 'بيولوجيا الخلية', en: 'Cell Biology', topics: ['cb-eukaryote', 'cb-membrane', 'cb-passive', 'cb-signaling'] },
             { id: 'MD203', ar: 'التشريح', en: 'Anatomy', topics: ['anat-tissues', 'anat-blood', 'anat-endocrine'] },
             { id: 'MD204', ar: 'علم الأنسجة', en: 'Histology', topics: ['hi-epithelial', 'hi-connective', 'hi-muscle-nerve'] },
-            { id: 'PC203', ar: 'الكيمياء التحليلية الصيدلية (٢)', en: 'Pharmaceutical Analytical Chemistry II' },
+            { id: 'PC203', ar: 'الكيمياء التحليلية الصيدلية (٢)', en: 'Pharmaceutical Analytical Chemistry II', topics: ['ac2-precip', 'ac2-endpoints'] },
             { id: 'PC204', ar: 'الكيمياء العضوية الصيدلية (٢)', en: 'Pharmaceutical Organic Chemistry II', topics: ['oc2-alkanes'] },
-            { id: 'PG202', ar: 'العقاقير (١)', en: 'Pharmacognosy I' },
-            { id: 'PT202', ar: 'الصيدلة الفيزيائية', en: 'Physical Pharmacy' },
+            { id: 'PG202', ar: 'العقاقير (١)', en: 'Pharmacognosy I', topics: ['pg-traditional', 'pg-quality'] },
+            { id: 'PT202', ar: 'الصيدلة الفيزيائية', en: 'Physical Pharmacy', topics: ['pp-units', 'pp-colligative', 'pp-osmosis', 'pp-buffers'] },
             { id: 'UR203', ar: 'التفكير النقدي', en: 'Critical Thinking' }
           ]
         }
