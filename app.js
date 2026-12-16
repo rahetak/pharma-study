@@ -282,7 +282,7 @@
 
   function footer() {
     return '<div class="divider"></div><p class="footnote">الكود مفتوح المصدر برخصة MIT — ' +
-      '<a href="' + REPO + '" target="_blank" rel="noopener">github.com/rahetak/pharma-study</a>' +
+      '<a class="repolink" href="' + REPO + '" target="_blank" rel="noopener"><span dir="ltr">github.com/rahetak/pharma-study</span></a>' +
       ' · <a href="#/about">عن الموقع</a> · <a href="#/sources">المصادر</a></p>';
   }
 
@@ -448,7 +448,7 @@
       '<p>هيكل المواد والأسماء الرسمية مأخوذة من لائحة كلية الصيدلة جامعة القاهرة (برنامج PharmD). المواد اللي لسه ملهاش محتوى مكتوب عليها «قيد الإضافة».</p>' +
       '<div class="divider"></div>' +
       '<h2>الكود والرخصة</h2>' +
-      '<p>كود الموقع والبيانات منشورين كمصدر مفتوح برخصة MIT: <a href="' + REPO + '" target="_blank" rel="noopener">' + REPO.replace('https://', '') + '</a>. الرخصة بتسمح بالاستخدام والتعديل والتوزيع مع ذكر حقوق النشر.</p>' +
+      '<p>كود الموقع والبيانات منشورين كمصدر مفتوح برخصة MIT: <a href="' + REPO + '" target="_blank" rel="noopener"><span dir="ltr">' + REPO.replace('https://', '') + '</span></a>. الرخصة بتسمح بالاستخدام والتعديل والتوزيع مع ذكر حقوق النشر.</p>' +
       '<p>محتوى الشرح ملخص من مصادر مفتوحة، وكل مصدر مذكور في صفحة <a href="#/sources">المصادر</a> بترخيصه.</p>' +
       '<div class="divider"></div>' +
       '<h2>الهيكل بالأرقام</h2>' +

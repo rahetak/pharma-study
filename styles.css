@@ -396,3 +396,4 @@ html,body{max-width:100%;overflow-x:hidden}
 .pendingbox{background:#fff;border:1px dashed #c9d8d4;border-radius:14px;padding:16px;margin-top:14px}
 .pendingbox .pbtitle{display:inline-block;font-size:12px;font-weight:800;color:#92400e;background:var(--amber-soft);border-radius:999px;padding:4px 11px;margin-bottom:10px}
 .pendingbox p{margin:0 0 10px;font-size:14px;line-height:1.8;color:var(--ink-soft)}
+.repolink span,.footnote a span{direction:ltr;unicode-bidi:isolate;white-space:nowrap;display:inline-block}
