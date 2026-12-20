@@ -18,7 +18,7 @@ window.CURRICULUM = {
             { id: 'MD101', ar: 'المصطلحات الطبية', en: 'Medical Terminology', topics: ['mt-wordparts'] },
             { id: 'NP101', ar: 'تكنولوجيا المعلومات', en: 'Information Technology' },
             { id: 'PC101', ar: 'الكيمياء التحليلية الصيدلية (١)', en: 'Pharmaceutical Analytical Chemistry I', topics: ['ac1-quant', 'ac1-curves', 'ac1-gravimetric'] },
-            { id: 'PC102', ar: 'الكيمياء العضوية الصيدلية (١)', en: 'Pharmaceutical Organic Chemistry I', topics: ['oc1-intro', 'oc1-acidbase', 'oc1-alkanes'] },
+            { id: 'PC102', ar: 'الكيمياء العضوية الصيدلية (١)', en: 'Pharmaceutical Organic Chemistry I', topics: ['oc1-intro', 'oc1-acidbase', 'oc1-alkanes', 'oc1-cyclo', 'oc1-stereo'] },
             { id: 'PG101', ar: 'النباتات الطبية', en: 'Medicinal Plants', topics: ['mp-authentication', 'mp-evidence'] },
             { id: 'PT101', ar: 'مدخل إلى الصيدلة', en: 'Pharmacy Orientation', topics: ['po-gpp', 'po-requirements'] },
             { id: 'UR101', ar: 'الرياضيات', en: 'Mathematics' },
